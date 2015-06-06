@@ -13,6 +13,6 @@ and here after pressing Shellyze button
 
 ![](https://github.com/motazreda/Shellyzer-Gui/blob/master/Example3.png)
 
-as you can see it disassembled succesfully
+as you can see it disassembled successfully
 
 Enjoy
